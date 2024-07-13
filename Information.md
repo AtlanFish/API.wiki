@@ -1,0 +1,1 @@
+Si le nom du serveur dans la configuration du velocity contient dev alors celui-ci sera reconnu en tant que serveur de développement et les datas seront séparer du serveur de production.
